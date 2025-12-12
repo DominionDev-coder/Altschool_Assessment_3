@@ -3,39 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Form Input Validation</title>
-    <link rel="stylesheet" href="assets/style.css">
+    <title>Registration Form - JS Validation</title>
 </head>
-<body>
 
-    <main>
-        <h1>User Registration Form</h1>
-        <form id="registrationForm">
-            <!-- Full Name -->
-            <label for="fullName">Full Name:</label>
-            <input type="text" id="fullName" name="fullName" placeholder="e.g., John Doe" required>
+<body style="font-family: Arial, sans-serif; background:#f4f4f4; padding:20px;">
 
-            <!-- Email -->
-            <label for="email">Email Address:</label>
-            <input type="email" id="email" name="email" placeholder="e.g., example@domain.com" required>
+    <h2 style="text-align:center;">User Registration</h2>
 
-            <!-- Password -->
-            <label for="password">Password:</label>
-            <input type="password" id="password" name="password" placeholder="At least 8 chars, 1 uppercase, 1 number, 1 special" required>
+    <form id="registrationForm" 
+          style="background:#fff; max-width:400px; margin:0 auto; padding:20px; border-radius:10px; box-shadow:0 0 10px rgba(0,0,0,0.1);">
 
-            <!-- Confirm Password -->
-            <label for="confirmPassword">Confirm Password:</label>
-            <input type="password" id="confirmPassword" name="confirmPassword" required>
+        <label>Full Name:</label><br>
+        <input type="text" id="fullName" style="width:100%; padding:8px; margin:6px 0;"><br>
 
-            <!-- Age -->
-            <label for="age">Age:</label>
-            <input type="number" id="age" name="age" placeholder="Must be 18 or older" required>
+        <label>Email:</label><br>
+        <input type="email" id="email" style="width:100%; padding:8px; margin:6px 0;"><br>
 
-            <!-- Submit Button -->
-            <button type="submit">Register</button>
-        </form>
-    </main>
+        <label>Password:</label><br>
+        <input type="password" id="password" style="width:100%; padding:8px; margin:6px 0;"><br>
 
-    <script src="assets/script.js"></script>
+        <label>Confirm Password:</label><br>
+        <input type="password" id="confirmPassword" style="width:100%; padding:8px; margin:6px 0;"><br>
+
+        <label>Age:</label><br>
+        <input type="number" id="age" style="width:100%; padding:8px; margin:6px 0;"><br>
+
+        <button type="submit" 
+            style="width:100%; padding:10px; margin-top:10px; background:#007bff; color:white; border:none; border-radius:5px; cursor:pointer;">
+            Register
+        </button>
+
+    </form>
+
+    <script src="script.js"></script>
 </body>
 </html>
